@@ -1,42 +1,114 @@
 .hero {
-  height: 85vh;
+  position: relative;
+  height: 90vh;
   display: flex;
-  justify-content: center;
   align-items: center;
-  background: linear-gradient(to right, #eff6ff, #dbeafe);
-  text-align: center;
-  padding: 0 2rem;
+  justify-content: flex-start;
+  padding: 90px 0 8%; /*Top, left-right, bottom */
+ 
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.18);
 }
 
 .hero-content {
+  position: relative;
+  z-index: 1;
   max-width: 700px;
+  margin-left: 8rem;
 }
 
 .hero-content h1 {
-  font-size: 3rem;
-  color: #1f2937;
-  margin-bottom: 1rem;
+ font-family: "Playfair Display", serif;
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
 }
 
 .hero-content p {
-  font-size: 1.2rem;
-  color: #4b5563;
-  line-height: 1.6;
-  margin-bottom: 2rem;
+  font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: 2.5rem;
 }
 
 .hero-btn {
-  background-color: #2563eb;
-  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color:  #d2a232;
+  color: #1f1f1f;
+
   border: none;
-  padding: 0.9rem 2rem;
+  padding: 16px 32px;
+
   font-size: 1rem;
   font-weight: 600;
-  border-radius: 8px;
+
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .hero-btn:hover {
-  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.hero-btn svg {
+  font-size: 0.9rem;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 768px) {
+  .hero {
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    height: 75vh;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 480px) {
+  .hero {
+    height: 70vh;
+    padding: 1.5rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .hero-btn {
+    width: 100%;
+    max-width: 220px;
+  }
 }

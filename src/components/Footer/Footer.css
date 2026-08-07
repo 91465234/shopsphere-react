@@ -1,21 +1,36 @@
 .footer {
-  background-color: #9dabc0;
-  color: #4b4848;
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 2.5rem 2rem;
   text-align: center;
-  padding: 2rem;
 }
 
-.footer-content h3 {
-  margin-bottom: 0.5rem;
-  font-size: 1.5rem;
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.footer-content p {
-  margin: 0.5rem 0;
-  color: #4b4848;;
+.footer-logo {
+color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 0.8rem;
+}
+ .footer-logo span {
+  color: #d2a232;
+}
+
+.footer-text {
+  color: #d1d5db;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  font-family: "Playfair Display", serif;
 }
 
 .copyright {
-  margin-top: 1rem;
-  font-size: 0.9rem;
+  color: #9ca3af;
+  font-size: 0.8rem;
+  font-family: "Playfair Display", serif;
 }
