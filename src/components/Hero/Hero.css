@@ -112,3 +112,56 @@
     max-width: 220px;
   }
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .hero {
+    height: 80vh;
+    padding: 90px 6% 0;
+  }
+
+  .hero-content {
+    max-width: 550px;
+    margin-left: 4rem;
+  }
+
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    height: auto;
+    padding: 120px 2rem 80px;
+
+    align-items: center;
+
+    background-position: 65% center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-content p {
+    max-width: 100%;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  .hero-btn {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+  }
+}
